@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ApresentacaoTestesUnitarios": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
